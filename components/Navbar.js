@@ -10,26 +10,24 @@ function Navbar() {
             <div id="mainmenu">
                 <nav>
                     <div className="logo">
-                        <img src="logo.png" alt="" />
+                        <div className="logo-3d">
+                            <img src="logo.png" alt="" />
+                        </div>
                         <a href="/">Shop</a>
                     </div>
                     <ul>
-                        <li>Fashion</li>
-                        <li>Electronics</li>
-                        <li>Food</li>
+                        <li><a href="/products">Fashion</a></li>
+                        <li><a href="/products">Electronics</a></li>
+                        <li><a href="/products">Food</a></li>
                     </ul>
 
                     <div className="icons-user">
-                        {/* <% if(!currentUser){ %> */}
-
-                        <a href="/login" className="btn-sec">
+                        <a href="/login" className="btn-nav-3d">
                             Login
                         </a>
-                        <a href="/register" className="btn-sec blue">
+                        <a href="/register" className="btn-nav-3d btn-nav-accent">
                             Sign Up
                         </a>
-
-                        {/* <% } else{ %> */}
                     </div>
 
                     <div id="close">
